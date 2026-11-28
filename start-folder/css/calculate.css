@@ -1,0 +1,52 @@
+/* 電卓全体 */
+.contact-form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 見出し */
+.contact-form h2 {
+    color: #2e7d32;
+    text-align: center;
+}
+
+/* 入力項目 */
+#calcForm label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* 数値入力欄と演算子 */
+#calcForm input,
+#calcForm select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #a5d6a7;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* 計算式 */
+#formula {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #e8f5e9;
+    border-radius: 6px;
+}
+
+/* 計算結果 */
+#result {
+    padding: 15px;
+    background-color: #c8e6c9;
+    color: #1b5e20;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 6px;
+}
