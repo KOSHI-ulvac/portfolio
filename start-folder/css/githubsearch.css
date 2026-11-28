@@ -1,0 +1,66 @@
+
+.contact-form {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+    color: #2e7d32;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#username {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #81c784;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#searchBtn {
+    width: 100%;
+    padding: 12px;
+    background-color: #195b4e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background-color: #2e7d32;
+}
+
+#result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #e8f5e9;
+    border-radius: 8px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+#result:empty {
+    display: none;
+}
+
+#result p {
+    margin: 10px 0;
+    color: #333333;
+}
+
+#result img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 3px solid #81c784;
+}
